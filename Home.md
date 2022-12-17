@@ -1,6 +1,4 @@
-Welcome to the Zwei-Faeuste-gegen-Informatik wiki!
-
-Projektplan
+#  Projektplan
 Muss folgendes beinhalten:
 * 	Eingabe des Gewichtes über Taster A & B und Bestätigungstaster
 * 	Eingabe des eingenommenen Lebensmittels über Taster A & B und Bestätigungstaster
